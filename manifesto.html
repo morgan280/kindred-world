@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#100f2d">
 <title>What If We Still Believed? · Sevenkin</title>
@@ -10,7 +11,7 @@
 *{box-sizing:border-box}html{background:#100f2d;color:#fff9ed;scroll-padding-top:110px}body{margin:0;font-family:Georgia,'Times New Roman',serif;--gold:#ffdb96;--tone:0;--fade:0;--p:0}a,button{color:inherit;text-decoration:none;cursor:pointer}button,.utility,.tag,.down,.enter,.progress,.skip,.notice{font:550 14px/1.4 system-ui,sans-serif}button{border:0;background:none;padding:0}a:focus-visible,button:focus-visible{outline:3px solid #f9ad53;outline-offset:4px}#vista,.shade,.grain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-3}#vista{background:linear-gradient(#141434,#686192 55%,#ffaf89 75%,#212346)}body{isolation:isolate}.grain{z-index:-2;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.76' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' opacity='.95' d='M0 0h200v200H0z'/%3E%3C/svg%3E")}.shade{z-index:-1;background:linear-gradient(90deg,rgba(12,12,36,.98),rgba(17,15,44,.89) 36%,rgba(24,17,49,.68) 49%,transparent 71%);opacity:calc(.62 + var(--tone)*.38)}
 header{position:fixed;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:21px 5vw;z-index:4;background:linear-gradient(#100f2de8,#100f2d85 68%,transparent);padding-bottom:38px}
 .logo{display:flex;align-items:center;gap:10px;font-size:26px;letter-spacing:-1px}.logo svg{width:40px;height:40px;color:var(--gold)}
-.utility{display:flex;align-items:center;gap:9px}.utility button,.utility a{display:inline-flex;align-items:center;justify-content:center;min-height:43px;gap:8px;border:1px solid #fff4;border-radius:40px;padding:10px 16px;background:#191830b8;backdrop-filter:blur(10px);transition:background .25s}.utility button:hover,.utility a:hover{background:#574263}.utility svg,.down svg,.enter svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}button[hidden]{display:none}.progress{height:3px;position:fixed;z-index:6;top:0;left:0;width:100%;transform-origin:left;transform:scaleX(var(--p));background:var(--gold)}
+.utility{display:flex;align-items:center;gap:9px}.utility button,.utility a{display:inline-flex;align-items:center;justify-content:center;min-height:43px;gap:8px;border:1px solid #fff4;border-radius:40px;padding:10px 16px;background:#191830b8;backdrop-filter:blur(10px);transition:background .25s}.utility button:hover,.utility a:hover{background:#574263}.utility svg,.down svg,.enter svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}.utility button[hidden],button[hidden]{display:none}.progress{height:3px;position:fixed;z-index:6;top:0;left:0;width:100%;transform-origin:left;transform:scaleX(var(--p));background:var(--gold)}
 .skip{position:fixed;left:12px;top:-80px;z-index:10;background:white;color:#1a1533;padding:10px}.skip:focus{top:10px}
 main{overflow:hidden}.intro{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 5vw 100px 8vw;position:relative}
 .tag{display:flex;align-items:center;gap:14px;letter-spacing:.21em;text-transform:uppercase;font-size:11px;font-weight:650;color:var(--gold)}.tag:before{content:"";height:1px;width:34px;background:currentColor}
@@ -26,6 +27,11 @@ nav{position:fixed;left:2.3vw;top:50%;transform:translateY(-50%);display:grid;z-
 @media(max-width:580px){.utility{gap:5px}.utility button,.utility a{padding:9px;min-width:40px;min-height:40px}.utility button{font-size:12px}.logo{font-size:20px;gap:5px}.logo svg{width:27px}.intro{padding:16svh 6vw 32svh;min-height:100svh}.intro h1{font-size:12.1vw;margin:18px 0}.intro p{font-size:17px;max-width:85vw}.tag{font-size:9.6px;gap:9px}.tag:before{width:21px}.down{margin-top:18px!important;font-size:13px}.down svg{width:34px;height:34px;padding:8px}nav{display:none}article{width:86vw}.chapter p{font-size:19px}.chapter h2{font-size:37px}.chapter .lift{font-size:26px}.intro .tag{letter-spacing:.15em}.shade{background:linear-gradient(#100e2cb0 12%,#100e2c82 45%,transparent 72%)}#dawn{padding:125px 7vw 31svh;background-position:center,69% bottom}#dawn .flower{width:70px;height:70px}.enter{font-size:14px;padding:16px 19px}}
 @media(prefers-reduced-motion:no-preference){html:not(.still){scroll-behavior:smooth}html:not(.still) .intro>*{animation:emerge 1.2s ease-out both}html:not(.still) .intro h1{animation-delay:.12s}html:not(.still) .intro p{animation-delay:.25s}html:not(.still) .down{animation-delay:.4s}@keyframes emerge{from{opacity:0;transform:translateY(15px)}}}
 .still *{animation:none!important;transition:none!important}
+#player:not([hidden]){position:fixed;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));z-index:5;display:grid;grid-template-columns:1fr auto 36px;gap:2px 12px;align-items:center;width:min(425px,94vw);background:#15132ef5;color:#fff8ee;padding:10px 10px 6px 19px;border-radius:23px;border:1px solid #fff3;box-shadow:0 4px 22px #100e2c40;font:500 13px system-ui}
+#player #seek{grid-column:1/3;width:100%;accent-color:#ffdb96;cursor:pointer;height:23px;margin:0}
+#stamp{font-size:12px;font-variant-numeric:tabular-nums;color:#ffdb96}
+#exitPlayer{grid-area:1/3/3/4;border-radius:50%;background:#ffffff15;font:23px system-ui;width:36px;height:36px;padding-bottom:3px}
+@media(max-width:370px){#player:not([hidden]){font-size:11px;gap:2px 5px;padding-left:12px}#stamp{font-size:10px}.utility button{gap:4px;padding:8px}.logo{font-size:17px}}
 </style>
 </head>
 <body>
@@ -36,7 +42,7 @@ nav{position:fixed;left:2.3vw;top:50%;transform:translateY(-50%);display:grid;z-
 <header>
 <a class="logo" href="./#Discover" aria-label="Sevenkin home"><svg aria-hidden="true"><use href="#seed"/></svg>Sevenkin</a>
 <div class="utility">
-<button id="voice" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg><span>Listen</span></button>
+<button id="voice" title="Listen to George · AI narration" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg><span>Listen</span></button>
 <button id="motion" aria-label="Pause animation" title="Pause animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="3"/></svg><span class="optional">Pause motion</span></button>
 <button id="share" aria-label="Share manifesto" title="Share manifesto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 11H3v10h18V11h-2"/></svg><span class="optional">Share</span></button>
 </div></header>
@@ -132,7 +138,13 @@ nav{position:fixed;left:2.3vw;top:50%;transform:translateY(-50%);display:grid;z-
 <p>Sevenkin exists to bring them together.</p>
 <a href="./#today" class="enter">I still believe in humanity.<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
 </div></section>
-</main><div id="message" role="status"></div>
+</main><div id="player" role="group" aria-label="Manifesto narration" hidden>
+<audio id="reading" preload="none"></audio>
+<span>George · AI narration</span><span id="stamp"></span>
+<input id="seek" aria-label="Recording position" type="range" min="0" max="380.343" step="0.1" value="0">
+<button id="exitPlayer" aria-label="Stop narration" title="Stop narration">×</button>
+</div>
+<div id="message" role="status"></div>
 <script>
 const $=s=>document.querySelector(s),canvas=$('#vista'),ctx=canvas.getContext('2d'),body=document.body,root=document.documentElement
 const sections=[...document.querySelectorAll('.chapter')],readable=[...document.querySelectorAll('main h1,main h2,main p,.notice')],nav=$('nav')
@@ -287,33 +299,119 @@ $('#share').onclick=async()=>{
  const url=location.href.split(/[?#]/)[0]
  try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);notice('Manifesto link copied.')}}catch(e){if(e.name!=='AbortError')prompt('Copy this link',url)}
 }
-const voice=$('#voice')
-if('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window){
- const synth=window.speechSynthesis
- let active=false,generation=0,utterance,current=0
- voice.hidden=false
- function stop(){generation++;active=false;synth.cancel();voice.querySelector('span').textContent='Listen';readable.forEach(el=>el.classList.remove('lit'))}
+const voice=$('#voice'), voiceLabel=voice.querySelector('span')
+const synth=window.speechSynthesis
+const canSpeak=!!synth&&'SpeechSynthesisUtterance' in window
+let active=false,generation=0,utterance,delayTimer,localReading=false
+function preferredVoice(voices){
+ const score=v=>{
+  const name=v.name.toLowerCase()
+  return (/natural|neural|premium|enhanced/.test(name)?100:0)+
+    (/daniel|oliver|arthur|ryan|guy|nathan|siri/.test(name)?35:0)+
+    (/karen|moira|samantha|serena|ava|alex|tessa/.test(name)?15:0)+
+    (/en[-_]gb/i.test(v.lang)?9:/en[-_]us/i.test(v.lang)?6:0)+(v.default?2:0)
+ }
+ return voices.filter(v=>v.localService&&/^en($|[-_])/i.test(v.lang)&&
+  !/albert|bad news|bahh|bells|boing|bubbles|cellos|wobble|eddy|flo |fred|good news|grandma|grandpa|jester|junior|organ|ralph|reed |rocko|sandy |shelley|superstar|trinoids|whisper|zarvox/i.test(v.name))
+  .sort((a,b)=>score(b)-score(a))[0]
+}
+function follow(el){
+ readable.forEach(e=>e.classList.toggle('lit',e===el&&!!el.closest('article')))
+ const bounds=el.getBoundingClientRect()
+ if(bounds.top<88||bounds.bottom>innerHeight-104)el.scrollIntoView({block:'center',behavior:paused?'instant':'smooth'})
+}
+function stopReading(){
+ generation++;active=false;clearTimeout(delayTimer)
+ if(localReading){localReading=false;synth.cancel()}
+ voice.title='Listen to George · AI narration';voiceLabel.textContent='Listen';readable.forEach(el=>el.classList.remove('lit'))
+}
+function startLocal(index){
+ if(!canSpeak){stopReading();notice('Audio is unavailable on this device.');return}
+ const token=generation
+ localReading=true;active=true;voiceLabel.textContent='Stop'
+ const selected=preferredVoice(synth.getVoices())
+ if(!selected){stopReading();notice('An English voice is not available on this device.');return}
  function speak(i){
-  if(!active||i>=readable.length){stop();return}
-  current=i
-  const el=readable[i],bounds=el.getBoundingClientRect(),token=generation
-  readable.forEach(e=>e.classList.remove('lit'))
-  if(el.closest('article'))el.classList.add('lit')
-  if(bounds.top<88||bounds.bottom>innerHeight-40)el.scrollIntoView({block:'center',behavior:paused?'instant':'smooth'})
+  if(!active||generation!==token)return
+  if(i>=readable.length){stopReading();return}
+  const el=readable[i],heading=el.matches('h1,h2')
   const text=el.matches('.notice')?'This letter mentions thoughts of suicide.':el.textContent.replace(/WeStill/,'We Still')
-  utterance=new SpeechSynthesisUtterance(text);utterance.lang='en-US';utterance.rate=.92
-  utterance.onend=()=>{if(generation===token)speak(i+1)}
-  utterance.onerror=()=>{if(generation===token){stop();notice('Narration is unavailable on this device.')}}
+  follow(el)
+  utterance=new SpeechSynthesisUtterance(text)
+  utterance.voice=selected;utterance.lang=selected.lang
+  utterance.rate=heading||el.matches('.lift,.signature')?.89:.96
+  utterance.onend=()=>{if(generation===token)delayTimer=setTimeout(()=>speak(i+1),el.matches('.notice')?2500:heading||el.matches('.lift,.signature')?840:410)}
+  utterance.onerror=()=>{if(generation===token){stopReading();notice('Narration is unavailable on this device.')}}
   synth.speak(utterance)
  }
- voice.onclick=()=>{
-  if(active){stop();return}
-  let i=readable.findIndex(x=>x.getBoundingClientRect().top>=80)
-  if(i<0)i=readable.length-1
-  active=true;voice.querySelector('span').textContent='Stop';speak(i)
- }
- addEventListener('pagehide',stop);addEventListener('hashchange',()=>{if(active)stop()})
+ speak(index)
 }
+function readingIndex(){
+ const i=readable.findIndex(x=>x.getBoundingClientRect().bottom>85)
+ return i<0?readable.length-1:i
+}
+if(canSpeak)synth.getVoices()
+const player=$('#player'),audio=$('#reading'),seek=$('#seek'),stamp=$('#stamp')
+const cues=[0,2.161,7.314,9.328,11.622,19.611,24.973,27.266,36.929,50.409,55.726,57.182,60.585,73.467,79.295,84.821,87.92,95.216,98.209,107.334,117.914,129.071,135.34,138.927,155.776,165.586,169.95,176.422,182.342,194.586,196.977,202.349,208.714,216.073,224.426,233.003,236.057,245.734,247.971,252.508,255.674,258.841,261.698,266.105,270.821,277.037,281.443,283.186,295.895,305.933,321.928,332.58,336.66,343.886,351.974,365.016,368.429,371.174,377.819]
+let lastCue=-1,ready=false,initial=0,failed=false
+function clock(sec){return Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0')}
+function cueAt(t){let i=0;while(i+1<cues.length&&cues[i+1]<=t)i++;return i}
+function renderTime(){
+ const t=audio.currentTime||0
+ if(Number.isFinite(audio.duration))seek.max=audio.duration
+ seek.value=t;stamp.textContent=clock(t)+' / '+clock(+seek.max)
+ seek.setAttribute('aria-valuetext',stamp.textContent)
+ if(audio.paused||!ready||player.hidden)return
+ const i=cueAt(t)
+ if(i!==lastCue){lastCue=i;follow(readable[i])}
+}
+function endSession(){
+ ready=false;lastCue=-1;player.hidden=true;stopReading();audio.pause()
+}
+function unavailable(){
+ if(player.hidden||failed)return
+ 
+ failed=true;endSession()
+ if(canSpeak&&preferredVoice(synth.getVoices())){notice('Recording unavailable. Tap Local to listen locally.');voiceLabel.textContent='Local';voice.title='Listen with a local voice'}
+ else notice('The recording couldn’t load. Please try again later.')
+}
+function playRecording(){
+ const ticket=generation
+ voice.title='Pause narration';voiceLabel.textContent='Pause'
+ audio.play().catch(e=>{if(ticket!==generation||e.name==='AbortError')return
+ if(e.name==='NotAllowedError'){voiceLabel.textContent='Resume';notice('Tap Resume to play the recording.')}
+ else unavailable()})
+}
+voice.hidden=false
+voice.onclick=()=>{
+ if(localReading){stopReading();failed=false;return}
+ if(failed&&voiceLabel.textContent==='Local'){startLocal(readingIndex());return}
+ if(!player.hidden){if(audio.paused)playRecording();else audio.pause();return}
+ failed=false;initial=readingIndex();lastCue=initial;player.hidden=false
+ if(!audio.hasAttribute('src'))audio.src='https://assets.vidiq.com/voiceovers/906090a3-3b2f-4ae8-838a-441c848e50a6/1b86834c-8267-4876-b84b-36405e52e3b0.mp3'
+ if(audio.readyState>=1){audio.currentTime=cues[initial];ready=true}
+ else if(audio.error)audio.load()
+ playRecording()
+}
+audio.onloadedmetadata=()=>{
+ if(player.hidden)return
+ audio.currentTime=cues[initial];ready=true;renderTime()
+}
+audio.onplaying=()=>{voice.title='Pause narration';voiceLabel.textContent='Pause';renderTime()}
+audio.onpause=()=>{if(!player.hidden){voice.title='Resume narration';voiceLabel.textContent='Resume'}}
+audio.onerror=unavailable
+audio.ontimeupdate=renderTime
+audio.onended=endSession
+seek.oninput=()=>{if(ready){audio.currentTime=+seek.value;renderTime()}}
+$('#exitPlayer').onclick=()=>{endSession();voice.focus({preventScroll:true})}
+function changeChapter(){
+ const section=document.getElementById(location.hash.slice(1))
+ const i=readable.findIndex(el=>section?.contains(el))
+ if(i<0){endSession();return}
+ if(localReading){stopReading();startLocal(i);return}
+ if(!player.hidden){initial=lastCue=i;if(ready)audio.currentTime=cues[i];readable.forEach(e=>e.classList.remove('lit'))}
+}
+addEventListener('pagehide',endSession);addEventListener('hashchange',changeChapter)
 resize();motion()
 </script>
 </body></html>
