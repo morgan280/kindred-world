@@ -45,6 +45,21 @@ nav{position:fixed;left:2.3vw;top:50%;transform:translateY(-50%);display:grid;z-
 #rejoin:hover{text-decoration:underline}
 #rejoin:not([hidden])+#byline{display:none}
 @media(max-width:740px){.choices{flex-direction:column;align-items:flex-start;margin:22px 0 13px;gap:13px}.choices .down{align-self:flex-start}.intro .safety{font-size:12px;max-width:85%}#startAudio{padding:12px 17px}.intro{padding-top:max(98px,13svh)}}
+
+#afterword{margin:36px auto 0;max-width:540px;scroll-margin-top:100px;color:#38244a;background:#fffaf1ed;border:1px solid #996d523d;border-radius:32px;padding:26px clamp(15px,4vw,38px);box-shadow:0 14px 48px #71405412}
+#afterword small{font:600 11px/1.5 system-ui;letter-spacing:.16em;color:#77516f;text-transform:uppercase}
+#afterword strong{display:block;font:normal clamp(25px,3vw,34px)/1.14 Georgia,serif;margin:14px auto;text-wrap:balance}
+#afterword button{color:#59307c;border-bottom:1px solid #bd96b1;min-height:44px}
+#afterword .echo{font:normal 20px/1.45 Georgia,serif;margin:auto auto 8px;text-wrap:balance}
+#afterword .echo:empty{display:none}
+#afterword .pebble{position:relative;display:block;margin:15px auto 24px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 34% 25%,#ffe7ac,#e99262 52%,#96446d);box-shadow:0 0 20px #ffc56e}
+.pebble:before,.pebble:after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid #a35a72}
+.pebble:after{inset:-15px;opacity:.4}
+@keyframes spreadKindness{from{transform:scale(.5);opacity:.85}to{transform:scale(1.55);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+html:not(.still) .pebble:before,html:not(.still) .pebble:after{animation:spreadKindness 3.6s ease-out infinite}
+html:not(.still) .pebble:after{animation-delay:.9s}
+html:not(.still) .echo span{display:block;animation:emerge .65s ease-out both}}
 </style>
 </head>
 <body>
@@ -152,6 +167,13 @@ nav{position:fixed;left:2.3vw;top:50%;transform:translateY(-50%);display:grid;z-
 <svg class="flower" aria-hidden="true"><use href="#seed"/></svg>
 <h2>We believe the people who can change the world are already here. They simply haven’t found each other yet.</h2>
 <p>Sevenkin exists to bring them together.</p>
+<aside id="afterword" aria-label="Our founding principle">
+<span class="pebble" aria-hidden="true"></span>
+<small>Our founding principle</small>
+<strong>Sevenkin grows when we help each other.</strong>
+<div class="echo" aria-live="polite" aria-atomic="true"></div>
+<button type="button" id="passItOn">Follow one act of kindness →</button>
+</aside>
 <a href="./#today" class="enter">I still believe in humanity.<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
 </div></section>
 </main><div id="player" role="group" aria-label="Manifesto narration" hidden>
@@ -452,10 +474,24 @@ function changeChapter(){
 addEventListener('pagehide',endSession);addEventListener('hashchange',changeChapter)
 startAudio.onclick=()=>beginReading(0)
 resize();motion()
+const moments=[
+ "Imagine you hear that a neighbor eats alone most nights. You pull up an extra chair at dinner.",
+ "Over dinner, he tells you how much he misses cooking for a crowd. Next Sunday, he brings a pot of soup and invites two neighbors.",
+ "A month later, someone from that table sets an extra place in another town. You may never meet the person who sits there."
+]
+let momentIndex=0
+const passButton=$('#passItOn')
+passButton.onclick=()=>{
+ const line=document.createElement('span')
+ line.textContent=moments[momentIndex]
+ $('#afterword .echo').replaceChildren(line)
+ momentIndex=(momentIndex+1)%moments.length
+ passButton.textContent=['Follow the ripple again ↺','What happens next? →','See how far it goes →'][momentIndex]
+}
 function startOnArrival(){
  if(document.hidden)return
  document.removeEventListener('visibilitychange',startOnArrival)
- if(!player.hidden||localReading)return
+ if(!player.hidden||localReading||location.hash==='#afterword')return
  const section=document.getElementById(location.hash.slice(1))
  const index=readable.findIndex(el=>section?.contains(el))
  beginReading(index>=0?index:readingIndex())
