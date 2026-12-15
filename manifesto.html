@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100f2d">
+<title>What If We Still Believed? · Sevenkin</title>
+<meta name="description" content="A letter from Morgan and the founding manifesto of Sevenkin, about the quiet ways we help each other keep going.">
+<style>
+*{box-sizing:border-box}html{background:#100f2d;color:#fff9ed;scroll-padding-top:110px}body{margin:0;font-family:Georgia,'Times New Roman',serif;--gold:#ffdb96;--tone:0;--fade:0;--p:0}a,button{color:inherit;text-decoration:none;cursor:pointer}button,.utility,.tag,.down,.enter,.progress,.skip,.notice{font:550 14px/1.4 system-ui,sans-serif}button{border:0;background:none;padding:0}a:focus-visible,button:focus-visible{outline:3px solid #f9ad53;outline-offset:4px}#vista,.shade,.grain{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-3}#vista{background:linear-gradient(#141434,#686192 55%,#ffaf89 75%,#212346)}body{isolation:isolate}.grain{z-index:-2;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.76' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23n)' opacity='.95' d='M0 0h200v200H0z'/%3E%3C/svg%3E")}.shade{z-index:-1;background:linear-gradient(90deg,rgba(12,12,36,.98),rgba(17,15,44,.89) 36%,rgba(24,17,49,.68) 49%,transparent 71%);opacity:calc(.62 + var(--tone)*.38)}
+header{position:fixed;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:21px 5vw;z-index:4;background:linear-gradient(#100f2de8,#100f2d85 68%,transparent);padding-bottom:38px}
+.logo{display:flex;align-items:center;gap:10px;font-size:26px;letter-spacing:-1px}.logo svg{width:40px;height:40px;color:var(--gold)}
+.utility{display:flex;align-items:center;gap:9px}.utility button,.utility a{display:inline-flex;align-items:center;justify-content:center;min-height:43px;gap:8px;border:1px solid #fff4;border-radius:40px;padding:10px 16px;background:#191830b8;backdrop-filter:blur(10px);transition:background .25s}.utility button:hover,.utility a:hover{background:#574263}.utility svg,.down svg,.enter svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}button[hidden]{display:none}.progress{height:3px;position:fixed;z-index:6;top:0;left:0;width:100%;transform-origin:left;transform:scaleX(var(--p));background:var(--gold)}
+.skip{position:fixed;left:12px;top:-80px;z-index:10;background:white;color:#1a1533;padding:10px}.skip:focus{top:10px}
+main{overflow:hidden}.intro{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 5vw 100px 8vw;position:relative}
+.tag{display:flex;align-items:center;gap:14px;letter-spacing:.21em;text-transform:uppercase;font-size:11px;font-weight:650;color:var(--gold)}.tag:before{content:"";height:1px;width:34px;background:currentColor}
+h1,h2,p{font-weight:400;margin:0;text-wrap:pretty}h1{font-size:clamp(64px,7.45vw,135px);line-height:1.01;letter-spacing:-.058em;margin:32px 0 26px}em{color:var(--gold);font-weight:400}.intro p{font-size:clamp(19px,1.55vw,27px);line-height:1.55;color:#f2e5f0;max-width:25em}.down{display:inline-flex;align-items:center;align-self:flex-start;gap:13px;margin-top:40px;letter-spacing:.03em}.down svg{width:43px;height:43px;border:1px solid #fff7;padding:11px;border-radius:50%}.down:hover svg{background:#ffffff22}
+article{width:min(44vw,630px);margin-left:8vw;padding-bottom:9vh}.chapter{padding:13vh 0 10vh;position:relative}h2{font-size:clamp(37px,3.9vw,65px);line-height:1.12;letter-spacing:-.04em;margin:24px 0 36px;text-wrap:balance}
+.chapter p{font-size:clamp(20px,1.55vw,26px);line-height:1.66;margin:0 0 1.28em;color:#fff7ed}.chapter .lift{font-size:clamp(26px,2.36vw,39px);line-height:1.36;font-style:italic;color:var(--gold);margin:1.55em 0;letter-spacing:-.018em}.chapter .signature{font-size:32px;font-style:italic;color:var(--gold);margin:24px 0 0}.chapter .notice{display:block;font-size:13px;color:#ddd6ec;line-height:1.6;margin-top:-14px;margin-bottom:25px}.chapter .notice a{text-decoration:underline;text-underline-offset:3px}.lit{box-shadow:-2px 0 #ffda91;padding-left:15px;margin-left:-17px!important}
+nav{position:fixed;left:2.3vw;top:50%;transform:translateY(-50%);display:grid;z-index:3;opacity:var(--tone);visibility:hidden}body.reading nav{visibility:visible}nav a{display:grid;place-items:center;width:32px;height:36px}nav a:before{content:"";width:6px;height:6px;border-radius:50%;border:1px solid #fff9;transition:.3s}nav a[aria-current=true]:before,nav a:hover:before{background:var(--gold);box-shadow:0 0 14px #ffbf61;transform:scale(1.38);border-color:var(--gold)}
+#dawn{min-height:110svh;display:grid;place-items:center;position:relative;text-align:center;color:#292037;padding:145px 6vw 30svh;background:linear-gradient(transparent,#fff3dc 22%,#fff7e9 65%,#fff5dc00 85%),url(horizon.jpg) center bottom/auto 39% no-repeat}
+#dawn .heart{max-width:830px}#dawn h2{font-size:clamp(34px,4.3vw,69px);margin:26px auto}#dawn p{font-size:clamp(22px,2vw,34px);color:#66417d;font-style:italic}#dawn .flower{width:95px;height:95px;color:#895566}.enter{display:inline-flex;gap:16px;align-items:center;padding:18px 26px;background:#53337b;color:white;border-radius:40px;font-size:16px;box-shadow:0 8px 32px #5d37552e;transition:.3s;margin-top:38px}.enter:hover{background:#392254;transform:translateY(-3px)}
+#message{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);background:#171332;color:#fff;font:14px system-ui;border-radius:15px;z-index:5}#message:not(:empty){padding:14px 18px}
+@media(min-aspect-ratio: 6/5){#dawn{background-size:auto,100% auto;background-position:center,center bottom;background-image:linear-gradient(transparent,#fff3dc 20%,#fff7e9 61%,transparent 86%),url(horizon.jpg)}}
+@media(max-width:860px){article{width:min(76vw,590px);margin:auto}.shade{background:linear-gradient(90deg,#0d0c2bd9,transparent 87%),linear-gradient(0deg,transparent 22%,#15132c55 60%);opacity:1}.shade:after{content:'';position:absolute;inset:0;background:#100e2ce8;opacity:var(--tone)}.intro{padding-top:104px;justify-content:flex-start}.intro p{max-width:62vw}.intro h1{font-size:clamp(55px,10vw,82px)}.intro .down{margin-top:24px}.logo{font-size:22px}.utility span.optional{display:none}.utility button,.utility a{padding:10px 12px}.logo svg{width:32px;height:32px}header{padding:16px 4vw 36px}.chapter{padding:10vh 0 6vh}}
+@media(max-width:580px){.utility{gap:5px}.utility button,.utility a{padding:9px;min-width:40px;min-height:40px}.utility button{font-size:12px}.logo{font-size:20px;gap:5px}.logo svg{width:27px}.intro{padding:16svh 6vw 32svh;min-height:100svh}.intro h1{font-size:12.1vw;margin:18px 0}.intro p{font-size:17px;max-width:85vw}.tag{font-size:9.6px;gap:9px}.tag:before{width:21px}.down{margin-top:18px!important;font-size:13px}.down svg{width:34px;height:34px;padding:8px}nav{display:none}article{width:86vw}.chapter p{font-size:19px}.chapter h2{font-size:37px}.chapter .lift{font-size:26px}.intro .tag{letter-spacing:.15em}.shade{background:linear-gradient(#100e2cb0 12%,#100e2c82 45%,transparent 72%)}#dawn{padding:125px 7vw 31svh;background-position:center,69% bottom}#dawn .flower{width:70px;height:70px}.enter{font-size:14px;padding:16px 19px}}
+@media(prefers-reduced-motion:no-preference){html:not(.still){scroll-behavior:smooth}html:not(.still) .intro>*{animation:emerge 1.2s ease-out both}html:not(.still) .intro h1{animation-delay:.12s}html:not(.still) .intro p{animation-delay:.25s}html:not(.still) .down{animation-delay:.4s}@keyframes emerge{from{opacity:0;transform:translateY(15px)}}}
+.still *{animation:none!important;transition:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#letter">Skip to the letter</a>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><symbol viewBox="-21 -21 42 42" id="seed"><g stroke="currentColor" stroke-width=".8" fill="none"><circle r="10"/><circle cx="10" r="10"/><circle cx="-10" r="10"/><circle cx="5" cy="8.66" r="10"/><circle cx="-5" cy="8.66" r="10"/><circle cx="5" cy="-8.66" r="10"/><circle cx="-5" cy="-8.66" r="10"/></g></symbol></svg>
+<canvas id="vista" aria-hidden="true"></canvas><div class="grain"></div><div class="shade"></div>
+<div class="progress"></div>
+<header>
+<a class="logo" href="./#Discover" aria-label="Sevenkin home"><svg aria-hidden="true"><use href="#seed"/></svg>Sevenkin</a>
+<div class="utility">
+<button id="voice" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></svg><span>Listen</span></button>
+<button id="motion" aria-label="Pause animation" title="Pause animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke-width="3"/></svg><span class="optional">Pause motion</span></button>
+<button id="share" aria-label="Share manifesto" title="Share manifesto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 11H3v10h18V11h-2"/></svg><span class="optional">Share</span></button>
+</div></header>
+<nav aria-label="Reading progress"></nav>
+<main>
+<section class="intro" id="opening">
+<div class="tag">The Sevenkin manifesto</div>
+<h1>What If We<br>Still <em>Believed?</em></h1>
+<p>For anyone who’s tired of caring so much and wondering if it makes a difference.</p>
+<a class="down" href="#letter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>Read Morgan’s letter</a>
+</section>
+<article>
+<section class="chapter" id="letter">
+<div class="tag">01 / A letter from our founder</div>
+<h2>Someone was there for me.</h2>
+<div class="notice">This letter mentions thoughts of suicide. <a href="#understanding">Skip to the manifesto</a></div>
+<p>I’ve been through some of the darkest moments of my life. There were times when I didn’t know if I wanted to stay in this world.</p>
+<p>The only reason I made it through those moments was the compassion and love of other people.</p>
+<p class="lift">I’m here today because someone cared.</p>
+<p>I think about that a lot when I look at the world we’re living in. I believe we’re having a hard time showing one another the very thing that kept me alive.</p>
+<p>That’s a big part of why I want Sevenkin to thrive. Somewhere out there, someone needs a little of the love that was given to me. Somewhere else, someone has that love to give. I want to help those two people find each other.</p>
+<p>And if today you’re the one who needs someone, there’s a place for you here, too.</p>
+<p class="signature">With love, Morgan</p>
+</section>
+<section class="chapter" id="understanding">
+<div class="tag">02 / Understanding</div>
+<h2>I understand why so many people have given up.</h2>
+<p>I understand what it feels like to look at the world and wonder whether anything we do will ever really make a difference. To witness the suffering, corruption, greed and destruction of the very things that make us human.</p>
+<p>To become so exhausted by the weight of it all that indifference begins to feel like peace.</p>
+<p>And I understand why some people choose to protect their hearts by simply no longer believing.</p>
+<p>But I keep coming back to a question.</p>
+<p class="lift">What might happen if the people who still care, even the ones who are tired of caring, could find each other?</p>
+</section>
+<section class="chapter" id="within">
+<div class="tag">03 / Change begins within</div>
+<h2>Perhaps it begins closer to home.</h2>
+<p>In our willingness to question our own beliefs, confront our own shortcomings, heal our own wounds and understand perspectives beyond our own.</p>
+<p>In our ability to listen without preparing a defense, to disagree without hatred, to forgive without losing ourselves and to love without expecting something in return.</p>
+<p>Every act of compassion has the potential to reach far beyond the person who receives it. Every conversation has the potential to awaken something within another human being.</p>
+<p class="lift">Every idea has the potential to become something greater when it finds the right people.</p>
+</section>
+<section class="chapter" id="attention">
+<div class="tag">04 / Our attention</div>
+<h2>What are we building with our time?</h2>
+<p>We can communicate across oceans, languages, cultures and borders in a matter of seconds. Yet in becoming so digitally connected, so many of us have become increasingly disconnected from one another, from ourselves and from the world around us.</p>
+<p>We spend hours consuming the lives of strangers while overlooking the people in our own communities who may desperately need someone to care.</p>
+<p>We have built entire industries around capturing human attention.</p>
+<p class="lift">What if we devoted that same intelligence, creativity and technology to awakening human potential?</p>
+<p>What if algorithms brought together people who could genuinely enrich each other’s lives?</p>
+<p>What if artificial intelligence helped us discover our shared humanity, encouraged critical thinking, stimulated creativity and connected people with the knowledge, resources and opportunities to create meaningful change?</p>
+</section>
+<section class="chapter" id="together">
+<div class="tag">05 / Compassion</div>
+<h2>Imagine if compassion became contagious.</h2>
+<p>What if someone feeling alone could find a community that made them feel understood?</p>
+<p>What if someone with an idea could find someone with the ability to bring it to life?</p>
+<p>What if someone who had lost their sense of purpose could rediscover it through helping another human being find theirs?</p>
+<p>Imagine the collective potential of millions of people choosing to dedicate even a small portion of their time to something greater than themselves.</p>
+<p>We don’t all need to agree. We don’t need to share the same religion, political ideology, nationality, background or understanding of consciousness.</p>
+<p>There is extraordinary beauty in our differences.</p>
+<p class="lift">Perhaps all we need is the willingness to recognize the humanity in one another and the humility to acknowledge that none of us has all the answers.</p>
+</section>
+<section class="chapter" id="ripples">
+<div class="tag">06 / The lives we touch</div>
+<h2>We can change someone’s world.</h2>
+<p>We may never completely eliminate suffering, injustice or division from this world.</p>
+<p>But we can feed someone who is hungry.</p>
+<p>We can sit beside someone who is grieving.</p>
+<p>We can restore a piece of nature.</p>
+<p>We can teach someone something that changes the trajectory of their life.</p>
+<p>We can remind someone who has forgotten their worth that their existence matters.</p>
+<p>And perhaps, through that one interaction, they will go on to do the same for someone else.</p>
+<p class="lift">We may never know how far the ripples of our kindness travel.</p>
+</section>
+<section class="chapter" id="hope">
+<div class="tag">07 / Hope</div>
+<h2>I still believe.</h2>
+<p>I would rather spend whatever time I have left on this Earth attempting to create something beautiful and meaningful, even at the risk of failure, than surrender to the belief that nothing can be done.</p>
+<p>Because hope requires courage. Compassion requires vulnerability. And meaningful change requires people who are willing to believe in a future they may never personally live to see.</p>
+<p>Somewhere in this world, there are people who feel exactly as you do. People who have experienced pain and still choose kindness. People who have witnessed darkness and still carry light. People who have every reason to give up and somehow continue to believe.</p>
+<p>They are scattered across cities, countries, cultures and continents, quietly wondering if anyone else sees what they see, feels what they feel or dreams of what they dream.</p>
+<p class="lift">Imagine what might happen if they could find one another.</p>
+<p>Imagine what they could build together. Imagine the world we could leave behind for those who come after us.</p>
+<p>Perhaps the future of humanity has always been waiting for us to remember what we are capable of when we come together.</p>
+<p>And perhaps the greatest contribution any of us can make is to leave this world a little more loving, a little more compassionate, a little more conscious and a little more hopeful than we found it.</p>
+<p>Even if we change just one person’s world.</p>
+<p class="lift">Even if that person is ourselves.</p>
+</section>
+</article>
+<section id="dawn"><div class="heart">
+<svg class="flower" aria-hidden="true"><use href="#seed"/></svg>
+<h2>We believe the people who can change the world are already here. They simply haven’t found each other yet.</h2>
+<p>Sevenkin exists to bring them together.</p>
+<a href="./#today" class="enter">I still believe in humanity.<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
+</div></section>
+</main><div id="message" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),canvas=$('#vista'),ctx=canvas.getContext('2d'),body=document.body,root=document.documentElement
+const sections=[...document.querySelectorAll('.chapter')],readable=[...document.querySelectorAll('main h1,main h2,main p,.notice')],nav=$('nav')
+sections.forEach(s=>{let a=document.createElement('a');a.href='#'+s.id;a.title=s.querySelector('.tag').textContent;a.setAttribute('aria-label',a.title);nav.append(a)})
+let paused=matchMedia('(prefers-reduced-motion: reduce)').matches
+try{paused=paused||localStorage.kindredStill==='yes'}catch{}
+const {sin,cos,PI}=Math,clamp=n=>Math.max(0,Math.min(1,n)),mix=(a,b,v)=>a+(b-a)*v
+let w,h,dpr,day=0,T=0,rid=0,last=0,glints=[],sky=document.createElement('canvas'),paint=sky.getContext('2d'),sunX,water,shore,unit,narrow,prev=-1
+function generator(n){return ()=>((n=Math.imul(n,1664525)+1013904223>>>0)/4294967296)}
+function color(a,b,t=day){return 'rgb('+a.map((v,i)=>Math.round(mix(v,b[i],t))).join(',')+')'}
+function dot(g,x,y,r,fill){g.fillStyle=fill;g.beginPath();g.arc(x,y,r,0,PI*2);g.fill()}
+function halo(g,x,y,r,fill){let v=g.createRadialGradient(x,y,0,x,y,r);v.addColorStop(0,fill);v.addColorStop(1,'transparent');g.fillStyle=v;g.fillRect(x-r,y-r,r*2,r*2)}
+function stroke(g,x,y,a,b,c,s){g.lineWidth=s;g.strokeStyle=c;g.beginPath();g.moveTo(x,y);g.lineTo(a,b);g.stroke()}
+function backdrop(){
+ const g=paint,R=generator(7723),cx=sunX,Y=water,S=unit
+ const grad=g.createLinearGradient(0,0,0,Y)
+ grad.addColorStop(0,color([8,12,41],[98,105,176]));grad.addColorStop(.48,color([33,37,89],[244,158,147]));grad.addColorStop(.87,color([90,72,136],[255,224,157]));grad.addColorStop(1,color([177,108,149],[255,239,190]))
+ g.fillStyle=grad;g.fillRect(0,0,w,h)
+ g.globalCompositeOperation='screen'
+ for(let i=0;i<140;i++){let x=R()*w,y=h*(.48-.35*x/w)+(R()-.5)*h*.22;halo(g,x,y,S*(.03+.115*R()),'rgba(144,105,201,'+(.08*(1-day))+')')}
+ for(let i=0;i<980;i++){let x=R()*w,y=R()*Y;dot(g,x,y,.24+R()**5*1.06,'rgba(255,231,199,'+(.68*R()*(1-day))+')')}
+ const my=h*(narrow?.46:.255),mx=w*(narrow?.77:.79),mrad=S*.052
+ g.globalAlpha=1-clamp(day*2.1);halo(g,mx,my,S*.24,'#f1b88272')
+ g.beginPath();g.arc(mx,my,mrad,0,PI*2);g.arc(mx+11,my-10,mrad*.9,0,PI*2);g.clip('evenodd')
+ dot(g,mx,my,mrad,'#ffedb9')
+}
+function landscape(){
+ let g=paint,S=unit,Y=water,R=generator(784),X=sunX
+ g.save();backdrop();g.restore()
+ const sy=Y+S*(.11-.42*day)
+ g.globalCompositeOperation='screen';halo(g,X,sy,.42*S,'rgba(255,147,50,'+(.3+.7*day)+')')
+ dot(g,X,sy,S*.088,'#fff4bd')
+ g.globalCompositeOperation='source-over'
+ // Far ridges and pine-covered shores
+ for(let k=0;k<5;k++){
+  const fill=color([[81,65,120],[58,54,110],[43,44,94],[28,32,77],[17,24,54]][k],[[214,145,140],[188,125,138],[144,104,139],[89,81,121],[57,58,97]][k])
+  g.beginPath();g.moveTo(0,Y+5)
+  for(let i=0;i<=700;i++){
+   const x=i*w/700,t=x/w
+   const y=Y-S*(.185-k*.042+(.042*sin(t*20+k*7)+.022*cos(t*48+k)+.008*sin(t*121+k*2)+.005*sin(i*.69)+.005*R())*(1-k*.12)+.065*Math.abs(t-X/w))
+   g.lineTo(x,y)
+   if(k>1&&R()<.64){const size=S*(.002+R()*.004)*(k-1);g.lineTo(x+1,y-size);g.lineTo(x+2,y)}
+  }
+  g.lineTo(w,Y+4);g.fillStyle=fill;g.fill()
+ }
+ const lake=g.createLinearGradient(0,Y,0,h);lake.addColorStop(0,color([111,90,157],[245,174,144]));lake.addColorStop(1,color([14,22,59],[92,81,130]));g.fillStyle=lake;g.fillRect(0,Y,w,h-Y)
+ for(let i=0;i<1450;i++){
+  const x=R()*w,y=Y+(h-Y)*R()**1.4
+  stroke(g,x,y,x+R()*S*.045,y,i%3?'#130f4024':'#ffe0cd22',R()*1.3)
+ }
+ for(let i=0;i<115;i++){
+  let x=R()*w,y=Y-S*(.004+R()*.024)
+  if(x>X-S*.09&&x<X+S*.09)continue
+  dot(g,x,y,.7+R()*.8,'#ffd28f');halo(g,x,y,6,'#ffbb6466')
+  let ry=Y+(Y-y)*R();stroke(g,x-2,ry,x+3,ry,'#ffb96866',.9)
+ }
+ // A single tree on a headland, with light carried from branch to branch.
+ const tx=w*(narrow?.885:.938),ty=shore,scale=S*(narrow?.66:.94)
+ const bark=color([14,16,40],[56,36,64])
+ g.save();g.translate(tx,ty);g.scale(scale/600,scale/600)
+ g.fillStyle=bark;g.beginPath();g.moveTo(-440,135);g.quadraticCurveTo(-359,58,-210,12);g.bezierCurveTo(-109,-23,-62,28,57,-36);g.lineTo(500,-80);g.lineTo(500,540);g.lineTo(-600,540);g.closePath();g.fill()
+ g.lineCap='round'
+ function branch(x,y,l,a,n){
+  let xx=x+cos(a)*l,yy=y+sin(a)*l
+  g.beginPath();g.moveTo(x,y);g.quadraticCurveTo((x+xx)/2+sin(a)*l*.12,(y+yy)/2-cos(a)*l*.12,xx,yy);g.lineWidth=.65+n**2*.56;g.strokeStyle=bark;g.stroke()
+  if(n>0){
+   branch(xx,yy,l*(.63+R()*.19),a-.24-R()*.52,n-1)
+   branch(xx,yy,l*(.59+R()*.28),a+.18+R()*.56,n-1)
+  }else{
+   for(let i=0;i<72;i++){
+    const p=R()*6.28,r=Math.sqrt(R())*38,fx=xx+cos(p)*r,fy=yy+sin(p)*r*.65
+    g.globalAlpha=.52+R()*.48
+    const gold=R()<.06+day*.11
+    dot(g,fx,fy,1+R()*6,gold?color([212,128,98],[255,192,88]):R()<.54?color([50,36,81],[174,69,77]):color([25,26,57],[99,48,84]))
+   }
+   g.globalAlpha=1
+   if(R()>.55){halo(g,xx,yy,23,'#ff9c4899');dot(g,xx,yy,2.9,'#ffe1a0')}
+  }
+ }
+ branch(0,13,114,-1.48,6);branch(9,-90,94,-2.42,5)
+ for(let i=0;i<450;i++){let x=R()*450-350,y=11+Math.max(0,-x-190)*.36-Math.max(0,x+62)*.25;stroke(g,x,y+12,x+R()*12-6,y-R()*17,bark,1.5)}
+ // Two people sitting side by side
+ function sitter(x,y,s,coat){
+  g.save();g.translate(x,y);g.scale(s,s)
+  dot(g,0,-39,7.5,bark);stroke(g,0,-34,0,-23,bark,8)
+  g.fillStyle=coat;g.beginPath();g.moveTo(-11,1);g.quadraticCurveTo(-12,-31,-1,-32);g.quadraticCurveTo(11,-32,12,1);g.fill()
+  stroke(g,-4,-1,-19,-9,bark,7);stroke(g,-19,-9,-31,6,bark,6)
+  stroke(g,-6,-24,-15,-7,coat,5);stroke(g,6,-22,14,2,coat,5);g.restore()
+ }
+ sitter(-174,8,.94,'#372440');sitter(-154,9,1.12,'#1e1a35')
+ stroke(g,-152,-16,-168,-17,'#201934',5);stroke(g,-168,-17,-180,-13,'#201934',4)
+ halo(g,-200,-4,35,'#ff973b99');dot(g,-200,-4,3.8,'#ffec9f')
+ g.restore()
+}
+function frame(now){
+ rid=0;if(document.hidden)return
+ if(!paused&&last&&now-last<33){rid=requestAnimationFrame(frame);return}
+ if(!paused)T+=Math.min(60,now-last)/1000
+ last=now
+ if(prev!==day){landscape();prev=day}
+ ctx.drawImage(sky,0,0,w,h)
+ const R=generator(159),S=unit
+ ctx.globalCompositeOperation='screen'
+ for(let i=0;i<70;i++){
+  let t=R()*6,x=R()*w,y=R()*water*.69,r=1.5+sin(t+T*.9)*1.2
+  ctx.globalAlpha=(1-day)*(.45+.3*sin(t+T))
+  stroke(ctx,x-r,y,x+r,y,'#fff2c9',1);stroke(ctx,x,y-r,x,y+r,'#fff2c9',1)
+ }
+ for(let i=0;i<96;i++){
+  const p=R()**1.6,y=water+p*(h-water),x=sunX+(R()-.5)*(.055+p*.19)*S+sin(3*i+T)*S*.006
+  ctx.globalAlpha=.18+.16*sin(i+T*1.7)+day*.22
+  if(x<w*(narrow?.58:.65)&&y<shore+S*.02||y<shore-S*.13)stroke(ctx,x,y,x+(.002+.028*R())*S,y,'#ffcd89',.7+R())
+ }
+ for(let i=0;i<65;i++){
+  let x=w*(.52+R()*.48)+12*sin(i+T*.35),y=h*(.42+R()*.55)-18*sin(i*6.8+T*.26)
+  ctx.globalAlpha=(.47+.45*sin(i*9.8+T*.78))*(1-.65*day)
+  halo(ctx,x,y,8,'#ffab3fcc');dot(ctx,x,y,1.4,'#ffe692')
+ }
+ ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over'
+ if(day>.32)for(let i=0;i<6;i++){
+  const x=w*((.53+i*.04+T*.011)%1.16),y=h*(.235+i*.025)+S*.012*sin(i+T*.8),b=S*(.007+.003*sin(i)),dy=b*.53*sin(T*3+i)
+  ctx.globalAlpha=clamp((day-.32)*4)*.77;stroke(ctx,x-b,y-dy,x,y,'#463051',1.4);stroke(ctx,x,y,x+b,y-dy,'#463051',1.4)
+ }
+ ctx.globalAlpha=1
+ if(!paused)rid=requestAnimationFrame(frame)
+}
+function update(){
+ const y=scrollY,len=Math.max(1,root.scrollHeight-innerHeight),f=clamp(y/len),tone=clamp(y/(innerHeight*.64))*clamp((len-y)/innerHeight*1.6)
+ day=Math.round(clamp((f-.06)/.78)*90)/90
+ body.style.setProperty('--p',f);body.style.setProperty('--tone',tone);body.classList.toggle('reading',tone>.45)
+ let active=0
+ sections.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.52)active=i})
+ ;[...nav.children].forEach((a,i)=>a.setAttribute('aria-current',String(active===i)))
+ if(!rid)rid=requestAnimationFrame(frame)
+}
+function resize(){
+ w=innerWidth;h=innerHeight;narrow=w<=860;dpr=Math.min(devicePixelRatio||1,1.6);unit=Math.min(w,h*1.02)
+ for(let g of [ctx,paint]){g.canvas.width=w*dpr;g.canvas.height=h*dpr;g.setTransform(dpr,0,0,dpr,0,0)}
+ sunX=w*(narrow?.53:.68);water=h*(narrow?.805:.703);shore=h*(narrow?.898:.831);prev=-1;update()
+}
+function motion(){
+ root.classList.toggle('still',paused)
+ const b=$('#motion'),label=paused?'Play motion':'Pause motion'
+ b.title=label;b.setAttribute('aria-label',label);b.querySelector('span').textContent=label;b.querySelector('path').setAttribute('d',paused?'M6 4l12 8-12 8Z':'M8 5v14M16 5v14')
+ update()
+}
+$('#motion').onclick=()=>{paused=!paused;motion()}
+addEventListener('resize',resize);addEventListener('scroll',update,{passive:true});document.addEventListener('visibilitychange',update)
+let msgTimer
+function notice(text){clearTimeout(msgTimer);$('#message').textContent=text;msgTimer=setTimeout(()=>$('#message').textContent='',4100)}
+$('#share').onclick=async()=>{
+ const url=location.href.split(/[?#]/)[0]
+ try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);notice('Manifesto link copied.')}}catch(e){if(e.name!=='AbortError')prompt('Copy this link',url)}
+}
+const voice=$('#voice')
+if('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window){
+ const synth=window.speechSynthesis
+ let active=false,generation=0,utterance,current=0
+ voice.hidden=false
+ function stop(){generation++;active=false;synth.cancel();voice.querySelector('span').textContent='Listen';readable.forEach(el=>el.classList.remove('lit'))}
+ function speak(i){
+  if(!active||i>=readable.length){stop();return}
+  current=i
+  const el=readable[i],bounds=el.getBoundingClientRect(),token=generation
+  readable.forEach(e=>e.classList.remove('lit'))
+  if(el.closest('article'))el.classList.add('lit')
+  if(bounds.top<88||bounds.bottom>innerHeight-40)el.scrollIntoView({block:'center',behavior:paused?'instant':'smooth'})
+  const text=el.matches('.notice')?'This letter mentions thoughts of suicide.':el.textContent.replace(/WeStill/,'We Still')
+  utterance=new SpeechSynthesisUtterance(text);utterance.lang='en-US';utterance.rate=.92
+  utterance.onend=()=>{if(generation===token)speak(i+1)}
+  utterance.onerror=()=>{if(generation===token){stop();notice('Narration is unavailable on this device.')}}
+  synth.speak(utterance)
+ }
+ voice.onclick=()=>{
+  if(active){stop();return}
+  let i=readable.findIndex(x=>x.getBoundingClientRect().top>=80)
+  if(i<0)i=readable.length-1
+  active=true;voice.querySelector('span').textContent='Stop';speak(i)
+ }
+ addEventListener('pagehide',stop);addEventListener('hashchange',()=>{if(active)stop()})
+}
+resize();motion()
+</script>
+</body></html>
